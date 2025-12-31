@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Filterable Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>portfolio gallery</h1>
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="city">City</button>
+            <button class="filter-btn" data-filter="tech">Tech</button>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" data-cat="nature" data-full="https://picsum.photos/id/1015/1200/800">
+                <img src="https://picsum.photos/id/1015/400/300" alt="Nature Valley">
+                <div class="overlay">
+                    <h3>Mountain Valley</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-cat="city" data-full="https://picsum.photos/id/1076/1200/800">
+                <img src="https://picsum.photos/id/1076/400/300" alt="City Architecture">
+                 <div class="overlay">
+                    <h3>Urban Walls</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-cat="tech" data-full="https://picsum.photos/id/0/1200/800">
+                <img src="https://picsum.photos/id/0/400/300" alt="Laptop Work">
+                 <div class="overlay">
+                    <h3>Workspace</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-cat="nature" data-full="https://picsum.photos/id/1018/1200/800">
+                <img src="https://picsum.photos/id/1018/400/300" alt="Mountain Lake">
+                 <div class="overlay">
+                    <h3>Serene Lake</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-cat="city" data-full="https://picsum.photos/id/1031/1200/800">
+                <img src="https://picsum.photos/id/1031/400/300" alt="City Skyline">
+                 <div class="overlay">
+                    <h3>Night Skyline</h3>
+                </div>
+            </div>
+             <div class="gallery-item" data-cat="tech" data-full="https://picsum.photos/id/180/1200/800">
+                <img src="https://picsum.photos/id/180/400/300" alt="Tech Setup">
+                 <div class="overlay">
+                    <h3>Coding Desk</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">&#10094;</button>
+        <div class="lightbox-content">
+            <img src="" alt="Lightbox Image" class="lightbox-img">
+        </div>
+        <button class="nav-btn next-btn">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
